@@ -1,0 +1,4 @@
+La prueba alcanzó los 20 TPS con una concurrencia máxima de 140 VUs.
+El p95 de respuesta se mantuvo por debajo de 1.5 s.
+La tasa de error global fue inferior al 3%.
+El servicio soporta la carga definida sin degradación significativa.
